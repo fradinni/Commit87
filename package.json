@@ -38,15 +38,15 @@
   "dependencies": {
     "electron-updater": "^6.8.11",
     "highlight.js": "^11.11.1",
-    "lucide-react": "^1.72.0",
+    "lucide-react": "^1.81.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "zustand": "^5.1.0"
   },
   "devDependencies": {
     "@electron/fuses": "^2.0.0",
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.0.3",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.0.2",
     "@vitejs/plugin-react": "^6.3.0",
     "electron": "^45.3.1",
